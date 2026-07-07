@@ -11,16 +11,17 @@ export default function Home() {
         The home for competitive Call of Duty.
       </p>
 
-      <div className="flex gap-6">
-        <button className="bg-green-600 px-6 py-3 rounded-lg hover:bg-green-500">
-          Find a Team
-          </button>
-        <a href="profile_page.html" className="mybutton" >
+      <div className="Landing page">
+        <a href="players.html" className="findplayers" >
+          Find Players
+        </a>
+        <a href="profile_page.html" className="profile" >
           Profile
         </a>
-        <button className="bg-blue-600 px-6 py-3 rounded-lg hover:bg-blue-500">
-          Recruit Players
-        </button>
+        <a href="teamate.html" className="findteammate" >
+          Find a Teammate
+        </a>
+        
       </div>
     </main>
   );
