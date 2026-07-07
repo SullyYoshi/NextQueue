@@ -14,8 +14,10 @@ export default function Home() {
       <div className="flex gap-6">
         <button className="bg-green-600 px-6 py-3 rounded-lg hover:bg-green-500">
           Find a Team
-        </button>
-
+          </button>
+        <a href="profile_page.html" className="mybutton" >
+          Profile
+        </a>
         <button className="bg-blue-600 px-6 py-3 rounded-lg hover:bg-blue-500">
           Recruit Players
         </button>
